@@ -1,0 +1,95 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="css/01.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="acceuil.html" id="link-accueil">Accueil</a></li>
+                <li><a href="acquis.html" id="link-acquis">Acquis</a></li>
+                <li><a href="stage.html" id="link-stage">Stage</a></li>
+                <li><a href="contact.html" id="link-contact">Contact</a></li>
+                <li>
+                    <div class="language-selector">
+                        <label for="languageSelect">Langue :</label>
+                        <select id="languageSelect" onchange="changeLanguage(this.value)">
+                            <option value="fr">Français</option>
+                            <option value="en">English</option>
+                        </select>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="image-container">
+        <img src="image/ft-coding-career-freepik-web.jpg" alt="Coding Image">
+    </section>
+
+    <section id="home" class="hero">
+        <h1>Bienvenue sur mon Portfolio</h1>
+    </section>
+    <section id="about" class="about">
+        <div id="me"><img src="/Photo interdit/IMG_3541.jpg" alt="me" alternatif width=10% height=10% margin-left=120px></div>
+        <h2><strong><u>À propos de moi</u></strong></h2>
+        <p>Je m'appelle CHEUNG-WONG Davy j'ai 19 ans. Je suis actuellement étudiant en BTS SIO SISR au Lycée La Mennais. Durant mes années de lycée notamment à partir de la 1ier ESTI2D j'ai commencer l'apprentissage de divers languages informatiques tels que : HTML , JAVA , C++ ainsi qu'un peu de Python en tant vous pouvez le constater avec ceux portefolio faite à la mains . Aujourd'hui je peux affirmer que je connais assez bien le HTML pour en faire ma vocation en temp que administrateur serveur et membre de la cyber-sécurité de votre entreprise .Pour plus d'information veillier télécharger mon CV ci-dessous . Merci pour votre lecture . </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Mon Portfolio. Tous droits réservés.</p>
+        <section id="download">
+            <h2>Télécharger mon CV</h2>
+            <a href="documents/CV.odg" download="Mon_CV.odg" class="download-link">Télécharger mon CV</a>
+        </section>
+    </footer>
+
+    <script>
+        // Textes en français et en anglais
+        const translations = {
+            fr: {
+                accueil: "Accueil",
+                aquis: "Acquis",
+                stage: "Stage",
+                contact: "Contact",
+                aquisTitle: "Bienvenue sur mon portfolio",
+                aboutTitle: "À propos de moi",
+                aboutText: "Je m'appelle CHEUNG-WONG Davy j'ai 19 ans. Je suis actuellement étudiant en BTS SIO SISR au Lycée La Mennais. Durant mes années de lycée notamment à partir de la 1ier ESTI2D j'ai commencer l'apprentissage de divers languages informatiques tels que : HTML , JAVA , C++ ainsi qu'un peu de Python en tant vous pouvez le constater avec ceux portefolio faite à la mains . Aujourd'hui je peux affirmer que je connais assez bien le HTML pour en faire ma vocation en temp que administrateur serveur et membre de la cyber-sécurité de votre entreprise .Pour plus d'information veillier télécharger mon CV ci-dessous . Merci pour votre lecture .",
+                footer: "&copy; 2024 Mon Portfolio. Tous droits réservés."
+            },
+            en: {
+                accueil: "Home",
+                aquis: "Skills",
+                stage: "Internship",
+                contact: "Contact",
+                aquisTitle: "Welcome to my portfolio",
+                aboutTitle: "About me",
+                aboutText: "My name is CHEUG-WONG Davy i have 19 years. I am currently a student in BTS SIO SISR at La Mennais High School.During the students for exactly in the high school time , apart the first STI2D , i practicing the most informatices languages for précis : HTML , JAVA , C++ and small Python , for exemple , this portefolio , i scripts the all pages the start at the moment . Now today i having the strong in the HTML language , for the work in the serveur admin and the member of the cyber-security in your entertainement . For more imformation , you can downlaod my CV in the sus . Thanks for read .  ",
+                footer: "&copy; 2024 My Portfolio. All rights reserved."
+            }
+        };
+
+        // Fonction pour changer la langue
+        function changeLanguage(lang) {
+            // Changer les textes des liens de navigation
+            document.getElementById('link-accueil').textContent = translations[lang].accueil;
+            document.getElementById('link-acquis').textContent = translations[lang].aquis;
+            document.getElementById('link-stage').textContent = translations[lang].stage;
+            document.getElementById('link-contact').textContent = translations[lang].contact;
+
+            // Changer les textes des sections
+            document.querySelector('#home h1').textContent = translations[lang].aquisTitle;
+            document.querySelector('#home p').textContent = translations[lang].aquisText;
+            document.querySelector('#about h2').textContent = translations[lang].aboutTitle;
+            document.querySelector('#about p').textContent = translations[lang].aboutText;
+
+            // Changer le texte du footer
+            document.querySelector('footer p').innerHTML = translations[lang].footer;
+        }
+    </script>
+</body>
+</html>
