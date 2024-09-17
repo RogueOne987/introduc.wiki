@@ -1,0 +1,159 @@
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="css/02.css">
+    <link rel="stylesheet" href="java/acceuil.java">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="acceuil.html">Accueil</a></li>
+                <li><a href="acquis.html">Acquis</a></li>
+                <li><a href="stage.html">Stage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li>       <div class="language-selector">
+                    <label for="languageSelect">Langue :</label>
+                    <select id="languageSelect" onchange="changeLanguage(this.value)">
+                        <option value="fr">Français</option>
+                        <option value="en">English</option>
+                    </select>
+                </div>
+                <script>
+                    // Textes en français et en anglais
+                    const translations = {
+                        fr: {
+                            accueil: "Accueil",
+                            aquis: "Aquis",
+                            stage: "Stage",
+                            contact: "Contact",
+                            aquisTitle: "Acquis",
+                            aquisText: "Découvrez mes projets et compétences.",
+                            parcoursTitle: "Voici mon parcours Scolaire",
+                            tableTitle : "Compétences mises en Oeuvre"<br>"Réalisation Professionnelles",
+                            footer: "&copy; 2024 Mon Portfolio. Tous droits réservés."
+                        },
+                        en: {
+                            accueil: "Home",
+                            aquis: "Skills",
+                            stage: "Internship",
+                            contact: "Contact",
+                            aquisTitle: "Skills",
+                            aquisText: "Discover my projects and skills.",
+                            parcoursTitle: "Here is my Educational Background",
+                            tableTitle: "Skills effect"<br>"Profesionnal realise",
+                            footer: "&copy; 2024 My Portfolio. All rights reserved."
+                        }
+                    };
+                
+                    // Fonction pour changer la langue
+                    function changeLanguage(lang) {
+                        // Changer les textes des liens de navigation
+                        document.querySelector('a[href="acceuil.html"]').textContent = translations[lang].accueil;
+                        document.querySelector('a[href="acquis.html"]').textContent = translations[lang].aquis;
+                        document.querySelector('a[href="stage.html"]').textContent = translations[lang].stage;
+                        document.querySelector('a[href="contact.html"]').textContent = translations[lang].contact;
+                
+                        // Changer les textes de la section 'hero'
+                        document.querySelector('#home h1').textContent = translations[lang].aquisTitle;
+                        document.querySelector('#home p').textContent = translations[lang].aquisText;
+                
+                        // Changer les textes de la section 'parcours'
+                        document.querySelector('#parcours h1').textContent = translations[lang].parcoursTitle;
+
+                         // Changer les textes de la section 'tableau'
+                         document.querySelector('#table th').textContent = translations[lang].tableTitle;
+                
+                        // Changer le texte du footer
+                        document.querySelector('footer p').innerHTML = translations[lang].footer;
+                    }
+                </script>
+                    </li> 
+            </ul>
+        </nav>
+
+           
+ 
+        
+        
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Aquis</h1>
+        <p>Découvrez mes projets et compétences.</p>
+    </section>
+    <section id="parcours" class="parcours">
+    <div class="animated-parcours">
+        <h1><strong><u>Voici mon parcours Scolaire</u></strong></h1>
+        <img src="/image/Diagramme sans nom.drawio.png" alt="" height="700px" , width="1100px">
+    </div>
+</section>
+
+
+    <section id="table">
+        <table class="animated-table">
+            <thead>
+                <tr>
+                    <th>Compétences mises en Oeuvre <br><br>Réalisation Professionnelles</th>
+                    <th>Note</th>
+                    <th>Apréciation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Block 1</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Block 2</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Block 3</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Atelier Profesionnel</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Anglais</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Maths</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>CEJM</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>Culture Général</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <div class="a">
+        <p>&copy; 2024 Mon Portfolio. Tous droits réservés.</p>
+    </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
